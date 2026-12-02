@@ -39,4 +39,4 @@ print(response.status_code)
 
 import requests
 response = requests.get(url)
-print(response.status_codes)
+print(response.status_code)

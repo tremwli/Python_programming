@@ -86,7 +86,6 @@ print(add_all(*a))
 def introduce2(**kargs):
     print(kargs)
 
-s
 d = {"name": "크롱", "age": 4, "kind": "공룡"}
 
 introduce2(name = "크롱", age = 4, kind = "공룡")

@@ -105,11 +105,12 @@ stock = {"연필": 10, "지우개": 5, "노트": 3}        # 기존 재고
 incoming = {"지우개": 4, "노트": 7, "볼펜": 12}     # 입고 내역
 
 # 클래식 for문
-for item, qty in incoming:
+for item, qty in incoming.items():     # .items() 없으면 키만 나와서 에러
     stock[item] = stock.get(item, 0) + qty
 print(stock)
 
 # 2. dict 컴프리핸션
+stock = {"연필": 10, "지우개": 5, "노트": 3}        # 위에서 이미 합쳤으니 다시 초기화
 stock.update({item: stock.get(item, 0) + qty for item, qty in incoming.items()}) 
 print(stock)
                                     # ✅ {'연필': 10, '지우개': 9, '노트': 10, '볼펜': 12}

@@ -137,8 +137,8 @@ print(num_info(4, 8, 1, 9, 3))              # ✅ (1, 9, 25, 5.0)
 # 3️⃣ 이름과 키워드 가변 인자로 받은 정보로 아래와 같이 문자열을 만들어 리턴하기
 
 def introduce(name, **kargs):
-    info = [f"{k} : {v}" for k,v in kargs.items()]
-    return "/".join([] + info)
+    info = [f"{k}: {v}" for k,v in kargs.items()]
+    return " / ".join([name] + info)
 
 
 

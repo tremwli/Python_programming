@@ -25,6 +25,7 @@ print(add.__doc__) # 함수 안의 독스트링 반환
 # ===========================================================
 def add_sub(a, b):
     return a + b, a - b
+# ✏️ [수정] 원래: print(add_sub(5, 3))
 print(add_sub(5, 3))          # (8, 2) 튜플
 print(*add_sub(5, 3))         # 8 2  (튜플을 풀어서 출력)
 x, y = add_sub(5, 3)          # 튜플 언패킹으로 받기
@@ -41,6 +42,7 @@ def add(a, b = 0):
      return a + b
 print(add(5, 10))
 print(add(5))
+# ✏️ [추가] 원래 필기에 없던 내용
 # print(add())    # TypeError: a는 기본값이 없어서 꼭 넣어야 함
 
 
@@ -90,8 +92,10 @@ print(add_all(*a))
 def introduce2(**kargs):
     print(kargs)
 
+# ✏️ [삭제] 원래 있던 줄: s
 d = {"name": "크롱", "age": 4, "kind": "공룡"}
 
+# ✏️ [수정] 원래: introduce2(name = "크롱", age = 4, kind = "공룡")
 introduce2(name = "크롱", age = 4, kind = "공룡", home = "뽀로로집")   # 개수 상관없이 전부 딕셔너리로
 introduce2(**d) # 안에 있는 내용물 뽑기
 

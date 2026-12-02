@@ -46,12 +46,14 @@ result.append(10)
 
 print(ori, result)
 
+# ✏️ [수정] 원래: # 얕은 복사(shallow copy) < 주소값을 복사(새로운리스트가아님) vs 깊은 복사(deep copy) < 값을 가져…
 # 대입(b = a)       : 복사 아님. 같은 리스트를 가리킴
 # 얕은 복사(shallow copy) : 바깥 리스트만 새로 만들고, 안쪽 리스트(객체)는 원본과 공유
 # 깊은 복사(deep copy)    : 안쪽 리스트까지 전부 새로 만듦
 ori = [[1, 2], [3, 4]]
 
 result = ori.copy()
+# ✏️ [수정] 원래: result.append(10)   # 원본 값이 바ㅜ낌 (얕은 복사니까)
 result.append(10)   # 바깥 리스트에 추가 -> 원본은 안 바뀜
 print(ori, result)
 

@@ -111,6 +111,7 @@ print(max(hours))                                                   # ✅ 6시�
 # 3️⃣ 가장 많이 공부한 요일 출력하기
 print(days[hours.index(max(hours))])   
 _,day = max(zip(hours, days))
+# ✏️ [수정] 원래: print                                                 # ✅ 토요일
 print(day)                                                 # ✅ 토요일
 
 

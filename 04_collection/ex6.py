@@ -9,6 +9,7 @@ d = {"name": "뽀로로", "age": 5}
 d2 = {"age": 23, "city": "일산"}
 
 d.update(d2) # upsert
+# ✏️ [추가] 원래 필기에 없던 내용
 print(d)
 
 print(d.pop("city"))    # 키로 삭제하면서 값을 돌려줌
@@ -30,6 +31,7 @@ print(a, b, c)
 print({**d})
 
 d2 = {"eng":90, "sci": 95}
+# ✏️ [수정] 원래: print({**d}, {**d2})
 print({**d}, {**d2})    # 따로따로 출력
 print({**d, **d2})      # 합치기. update와 결과 동일 (겹치는 키는 뒤쪽 값)
 # 위 딕셔너리를 key 리스트와 value 리스트로 만들기
@@ -109,11 +111,13 @@ stock = {"연필": 10, "지우개": 5, "노트": 3}        # 기존 재고
 incoming = {"지우개": 4, "노트": 7, "볼펜": 12}     # 입고 내역
 
 # 클래식 for문
+# ✏️ [수정] 원래: for item, qty in incoming:
 for item, qty in incoming.items():     # .items() 없으면 키만 나와서 에러
     stock[item] = stock.get(item, 0) + qty
 print(stock)
 
 # 2. dict 컴프리핸션
+# ✏️ [추가] 원래 필기에 없던 내용
 stock = {"연필": 10, "지우개": 5, "노트": 3}        # 위에서 이미 합쳤으니 다시 초기화
 stock.update({item: stock.get(item, 0) + qty for item, qty in incoming.items()}) 
 print(stock)

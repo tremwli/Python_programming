@@ -26,12 +26,15 @@ print(math.pi)
 
 # 별칭 만들기
 import math as m
+# ✏️ [수정] 원래: print(m.sqrt)
 print(m.sqrt(16))
 print(m.pi)
 
+# ✏️ [수정] 원래: # 모듈명 없이 바로 함수명으로 불러오기
 # 모듈명 없이 바로 함수명으로 불러오기 (여러 개는 쉼표로)
 from math import sqrt, pi
 
+# ✏️ [수정] 원래: # 여러 함수 불러오기
 print(sqrt(16))
 print(pi)
 
@@ -67,6 +70,7 @@ print(type(response.text))
 
 # 직렬화와 역직렬화
 # -> 직렬화(Serialization): 메모리 상의 객체(딕셔너리)를 파일 저장 or 전송이 가능한 형태로 변환
+# ✏️ [추가] 원래 필기에 없던 내용
 # -> 역직렬화(Deserialization): 저장된 or 전송받은 데이터를 원래의 객체로 복원
 # 직렬화 방식 종류: XML, JSON, YAML
 

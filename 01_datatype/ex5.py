@@ -54,6 +54,7 @@ print(s.endswith("Python"))         # False
 
 # 이전 문자열을 새로운 문자열로 치환하는 문자열 메소드
 # 문제) replace는 원본 문자열을 바꿀까요? 새로운 문자열을 만들까요?
+# ✏️ [추가] 원래 필기에 없던 내용
 # -> 새로운 문자열을 만든다. 문자열은 immutable이라 원본 s는 그대로
 print(s.replace("Python", "C"))     # 전체 치환
 print(s.replace("Python", "C", 1))  # 1개만 치환

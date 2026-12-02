@@ -17,6 +17,7 @@ i = 0
 
 while i < len(nums):
     if target == nums[i]:
+        # ✏️ [수정] 원래: print(f"{target} found.")
         print(f"{target} found.")   # break가 없어서 찾아도 끝까지 돌고 else(not found)도 실행됨 -> 찾으면 break 넣기
 
     i+=1

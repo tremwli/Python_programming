@@ -10,6 +10,7 @@ print(a, type(a))
 
 # 2진수, 8진수, 10진수
 print(bin(a), oct(a), hex(a))
+# ✏️ [수정] 원래: # 0b, 0o, 0x가 붙는 건 2진수, 8진수, 10진수 임을 알려주기 위함임
 # 0b, 0o, 0x가 붙는 건 2진수, 8진수, 16진수 임을 알려주기 위함임
 print(ord("A"), chr(65))  # 아스키 코드 알려주는 거
 
@@ -57,4 +58,5 @@ print(float(10))
 print(int(3.14))
 print(int("100"))
 print(float("3.14"))
+# ✏️ [수정] 원래: # print("3.14") 안됨
 # print(int("3.14"))  # 안됨 -> ValueError (실수 모양 문자열은 int()로 바로 변환 불가, int(float("3.14"))는 가능)

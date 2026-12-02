@@ -106,6 +106,7 @@ print(a + [10, 20])
 
 a.extend([30, 40])
 print(a)    # 원본이 바뀜
+# ✏️ [추가] 원래 필기에 없던 내용
 
 a.append([50, 60])      # append는 통째로 원소 하나로 들어감 (extend는 풀어서 넣음)
 print(a)

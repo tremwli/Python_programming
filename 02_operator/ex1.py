@@ -36,6 +36,7 @@ print(not b)
 
 # print(a / b)
 
+# ✏️ [수정] 원래: if a > 0 or a /b :
 if a > 0 or a /b :      # or는 앞이 True면 뒤(a/b, 0으로 나누기)를 실행 안 함 -> 에러 없음 (단락 평가)
     print("yes")
 else:

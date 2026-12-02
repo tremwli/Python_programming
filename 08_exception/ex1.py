@@ -113,6 +113,7 @@ def calc(a, op, b):
     try:
         a, b = int(a), int(b)
     except ValueError:
+        # ✏️ [수정] 원래: ValueError("숫자를 입력해주세요.")
         raise ValueError("숫자를 입력하세요.")     # raise가 있어야 예외가 실제로 던져짐
        
     if op == "+":

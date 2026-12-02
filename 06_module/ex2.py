@@ -39,4 +39,5 @@ print(response.status_code)
 
 import requests
 response = requests.get(url)
+# ✏️ [수정] 원래: print(response.status_codes)
 print(response.status_code)

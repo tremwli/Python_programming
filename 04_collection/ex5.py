@@ -19,6 +19,7 @@ print(d)
 
 # 키로 값 가져오기
 print(d["name"])
+# ✏️ [추가] 원래 필기에 없던 내용
 # print(d["phone"])     # 없는 키 -> KeyError
 
 
@@ -38,6 +39,7 @@ d["phone"] = "6313-0575" # 전번 추가
 print(d)
 
 del d["phone"] # 전번 삭제
+# ✏️ [추가] 원래 필기에 없던 내용
 print(d)
 
 print(d.pop("age"))     # 키로 삭제하면서 값을 돌려줌
@@ -106,6 +108,7 @@ print(d)
 print(hash(12345))
 print(hash("python"))
 print(hash((1, 2)))
+# ✏️ [추가] 원래 필기에 없던 내용
 # print(hash([1, 2]))    # 리스트는 unhashable -> TypeError
 
 
@@ -138,6 +141,7 @@ print(dict(sorted(d.items()))) # 이러면 다시 딕셔너리
 def key(x):
     return x[1] # key 함수를 만들어줘야 함. key 함수의 리턴값: 정렬의 기준(value로 정렬해달라고 한거임)
 print(dict(sorted(d.items(), key=key)))
+# ✏️ [추가] 원래 필기에 없던 내용
 print(dict(sorted(d.items(), key=key, reverse=True)))     # value 기준 내림차순
 
 # 정렬 기준 설정하기

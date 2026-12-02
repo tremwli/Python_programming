@@ -52,7 +52,12 @@ print(ori, result)
 ori = [[1, 2], [3, 4]]
 
 result = ori.copy()
-result.append(10)   # 바깥 리스트에 추가 -> 원본은 안 바뀜 (result[0].append(...)처럼 안쪽을 바꾸면 원본도 바뀜)
+result.append(10)   # 바깥 리스트에 추가 -> 원본은 안 바뀜
+print(ori, result)
+
+print(id(ori), id(result))     # 바깥 리스트는 서로 다른 객체
+result = ori.copy()
+result[0].append(10)        # 안쪽 리스트는 공유 -> 원본이 같이 바뀜
 print(ori, result)
 
 

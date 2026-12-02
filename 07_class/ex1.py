@@ -172,7 +172,8 @@ class Dog:
     @classmethod
 
     def show_count(cls):
-        print(f"현재 {Dog.species}는 {Dog.count}마리 입니다.")
+        # print(f"현재 {Dog.species}는 {Dog.count}마리 입니다.")
+        print(f"현재 {cls.species}는 {cls.count}마리 입니다.")    # cls = 클래스 자기 자신 (여기선 Dog)
 
 
 
@@ -242,7 +243,7 @@ class Student:
 
     @classmethod
     def get_std_cnt(cls):
-        return Student.count
+        return cls.count
 
 
 

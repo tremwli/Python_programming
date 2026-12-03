@@ -20,9 +20,10 @@ a += 4
 a += 1
 
 # 비교 연산자
+print("비교연산자")
 print(3 == 3.0)
 print(3 != 4)
-print("apple" < "apble") # c처럼 사전순
+print( "문자열 비교", "" < "") # c처럼 사전순
 print(1 < 2 < 3) # 연쇄 비교 가능, 1 < 2 and 2 < 3 이렇게 해석함
 print(1 < 3 < 2) # true and false 여서 false 로 나옴
 
@@ -63,7 +64,7 @@ print("짝수") if a % 2 == 0 else print("홀수")
 
 score = 85
 grade = None
-grade = 'A' if score >= 90 else 'B' if score >= 80 else 'C' if score >= 70 else 'D'  
+grade = 'A' if score >= 90 else ('B' if score >= 80 else ('C' if score >= 70 else 'D')) 
 print(grade)
 
 

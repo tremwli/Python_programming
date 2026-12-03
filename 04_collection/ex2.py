@@ -53,7 +53,6 @@ result = ori.copy()
 result.append(10)   # 원본 값이 바ㅜ낌 (얕은 복사니까)
 print(ori, result)
 
-
 # 깊은 복사를 하려면?
 import copy
 

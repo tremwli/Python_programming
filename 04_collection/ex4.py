@@ -26,7 +26,7 @@ print(tuple(a))
 a, b = 10, 20
 a, b = b, a
 print(a, b)
-
+print("튜플 언패킹")
 # 튜플 언패킹
 t = (1, 2, 3, 4)
 
@@ -53,7 +53,7 @@ print(tuple(zip(subjects, scores)))
 # ===========================================================
 #  Tuple Comprehension은 없음
 # ===========================================================
-
+print("튜플 제네레이터")
 # Generator 표현식
 gen = (x for x in range(1, 11))
 print(gen)
@@ -73,6 +73,7 @@ a = [x for x in range(1, 11)]
 b = (x for x in range(1, 11))
 print(a, b)
 
+print("여기!!!!!!!!!!!!!!")
 print(sum(a), sum(b))
 print(sum(a), sum(b))
 

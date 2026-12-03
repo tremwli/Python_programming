@@ -100,6 +100,8 @@ def make_dataset(data):
     return inputs, labels
 
 
+
+
 # 학습용, 평가용 데이터를 각각 숫자로 변환
 train_inputs, train_labels = make_dataset(train_data)
 test_inputs, test_labels = make_dataset(test_data)

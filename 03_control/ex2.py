@@ -9,7 +9,7 @@ while i < 11:
 
     
 else:
-    print("End")
+    print(i)
 
 nums = [1, 3, 5, 7, 9]
 target = 2

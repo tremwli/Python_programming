@@ -58,7 +58,7 @@ with open(FILE_PATH, "w", encoding="utf-8") as f:
 # ===========================================================
 
 with open(FILE_PATH, "r", encoding="utf-8") as f:
-    content = f.readlines()                 # 전체를 하나의 문자열로
+    content = f.read()                 # 전체를 하나의 문자열로
     print(content)
 
 with open(FILE_PATH, "r", encoding="utf-8") as f:

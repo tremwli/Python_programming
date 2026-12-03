@@ -119,6 +119,8 @@ print(a[::-1])                      # nohtyP 출력 (step이 음수이면 처음
 print(a[1:5:-1])                    # 출력 안됨 (step이 음수이면 start가 end보다 커야 함)
 print(a[5:1:-1])                    # noth 출력
 
+print(a[-5:-1])                     # 음수인덱스 : ytho 출력
+
 # 인덱싱과 슬라이싱 차이
 # print(a[100])                     # IndexError 
 

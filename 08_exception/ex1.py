@@ -113,7 +113,7 @@ def calc(a, op, b):
     try:
         a, b = int(a), int(b)
     except ValueError:
-        ValueError("숫자를 입력해주세요.")
+        raise ValueError("숫자를 입력해주세요.")
        
     if op == "+":
         return a + b

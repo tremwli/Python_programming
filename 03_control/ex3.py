@@ -1,6 +1,6 @@
 # for 문
 
-# for x in 리터러블(반복하능한)객체:
+# for x in 리터러블(반복가능한)객체:
 # ....
 
 for i in range(5):
